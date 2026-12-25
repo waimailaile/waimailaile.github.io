@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>鹈鹕开火箭坐飞机，手拿两只鸡</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px;background:#0b1026;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#fff}
+  h1{font-size:clamp(26px,4vw,44px);letter-spacing:.04em;text-align:center}
+  p{color:#c7d2fe;text-align:center}
+  .stage{width:min(1100px,100%);border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18)}
+  svg{display:block;width:100%;height:auto}
+  .bob{animation:bob 3.2s ease-in-out infinite;transform-origin:600px 430px}
+  .flame{animation:flame .45s ease-in-out infinite alternate;transform-origin:330px 505px}
+  .cloud1{animation:drift 13s linear infinite}
+  .cloud2{animation:drift 19s linear infinite reverse}
+  .wiggle{animation:wiggle 1.1s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}
+  .wiggle2{animation:wiggle 1.3s ease-in-out infinite alternate-reverse;transform-origin:center;transform-box:fill-box}
+  .scarf{animation:scarf 1.4s ease-in-out infinite alternate;transform-origin:535px 285px}
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-14px) rotate(.5deg)}}
+  @keyframes flame{from{transform:scale(.88) rotate(-2deg)}to{transform:scale(1.12) rotate(2deg)}}
+  @keyframes drift{from{transform:translateX(-35px)}to{transform:translateX(45px)}}
+  @keyframes wiggle{from{transform:rotate(-5deg)}to{transform:rotate(6deg)}}
+  @keyframes scarf{from{transform:rotate(-3deg)}to{transform:rotate(5deg)}}
+</style>
+</head>
+<body>
+<h1>鹈鹕开火箭坐飞机，手拿两只鸡</h1>
+<div class="stage">
+<svg viewBox="0 0 1200 800" role="img" aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="title">鹈鹕开火箭坐飞机手拿两只鸡</title>
+  <desc id="desc">一只戴飞行员护目镜的鹈鹕骑在火箭上，火箭架在飞机上，鹈鹕两边翅膀各拎着一只鸡。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/><stop offset=".55" stop-color="#bae6fd"/><stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="rocketBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#e2e8f0"/><stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="planeBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <radialGradient id="sun"><stop offset="0" stop-color="#fff7cc"/><stop offset="1" stop-color="#facc15"/></radialGradient>
+    <g id="chicken">
+      <!-- tail -->
+      <path d="M-42 2 L-76 -28 L-62 8 L-84 2 L-58 28 Z" fill="#f59e0b"/>
+      <!-- body -->
+      <ellipse cx="0" cy="12" rx="52" ry="42" fill="#fff7ed" stroke="#d6a35c" stroke-width="4"/>
+      <path d="M-28 4 Q4 -22 34 6 Q10 34 -22 28 Q-42 18 -28 4Z" fill="#fde68a"/>
+      <!-- head -->
+      <circle cx="42" cy="-28" r="27" fill="#fff7ed" stroke="#d6a35c" stroke-width="4"/>
+      <path d="M25 -52 Q28 -76 44 -60 Q50 -82 62 -58 Q76 -70 70 -44 Q48 -56 25 -52Z" fill="#ef4444"/>
+      <path d="M66 -32 L96 -22 L66 -12Z" fill="#f97316"/>
+      <path d="M58 -8 Q70 8 58 18 Q46 4 58 -8Z" fill="#ef4444"/>
+      <circle cx="48" cy="-34" r="5" fill="#111827"/>
+      <circle cx="50" cy="-36" r="1.8" fill="#fff"/>
+      <!-- dangling legs -->
+      <path d="M-14 50 L-18 82 M-18 82 L-32 92 M-18 82 L-4 92 M22 50 L28 82 M28 82 L14 92 M28 82 L42 92" stroke="#f97316" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+    <g id="cloud" fill="#ffffff" opacity=".92">
+      <ellipse cx="0" cy="0" rx="74" ry="34"/><ellipse cx="58" cy="-12" rx="62" ry="42"/><ellipse cx="118" cy="2" rx="72" ry="32"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="1060" cy="112" r="62" fill="url(#sun)"/>
+  <g class="cloud1"><use href="#cloud" x="80" y="128"/></g>
+  <g class="cloud2" opacity=".75"><use href="#cloud" x="850" y="205" transform="scale(.82)"/></g>
+  <g class="cloud1" opacity=".65"><use href="#cloud" x="90" y="690" transform="scale(1.15)"/></g>
+  <g fill="#ffffff" opacity=".8">
+    <path d="M170 250 q18-18 36 0 q18-18 36 0" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+    <path d="M930 330 q15-15 30 0 q15-15 30 0" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g class="bob">
+    <!-- airplane underneath -->
+    <g>
+      <path d="M190 610 L300 520 L365 520 L330 610Z" fill="#2563eb"/>
+      <path d="M225 590 L145 505 L205 492 L300 565Z" fill="#1d4ed8"/>
+      <path d="M155 632 Q170 575 300 560 L850 545 Q1015 548 1058 600 Q1015 655 845 660 L310 668 Q180 665 155 632Z" fill="url(#planeBody)" stroke="#64748b" stroke-width="5"/>
+      <path d="M170 628 Q520 600 1045 600 Q1015 650 845 655 L330 662 Q205 660 170 628Z" fill="#3b82f6" opacity=".9"/>
+      <path d="M520 650 L690 650 L610 745 L470 745Z" fill="#2563eb" stroke="#1e40af" stroke-width="5"/>
+      <g fill="#0ea5e9" stroke="#0369a1" stroke-width="3">
+        <circle cx="390" cy="600" r="17"/><circle cx="455" cy="598" r="17"/><circle cx="520" cy="596" r="17"/>
+        <circle cx="585" cy="594" r="17"/><circle cx="650" cy="592" r="17"/><circle cx="715" cy="590" r="17"/><circle cx="780" cy="588" r="17"/>
+      </g>
+      <path d="M905 565 Q985 570 1025 600 L905 602Z" fill="#0ea5e9" stroke="#0369a1" stroke-width="4"/>
+      <text x="355" y="642" font-size="30" font-weight="800" fill="#ffffff" letter-spacing="3">PELICAN AIR</text>
+    </g>
+
+    <!-- rocket flames -->
+    <g class="flame">
+      <path d="M355 470 Q215 500 150 565 Q275 565 365 535Z" fill="#f97316"/>
+      <path d="M350 488 Q255 510 205 548 Q300 545 360 522Z" fill="#facc15"/>
+      <path d="M348 500 Q300 518 265 535 Q318 535 355 518Z" fill="#fff7cc"/>
+    </g>
+
+    <!-- rocket, nose to upper right -->
+    <g transform="rotate(-17 620 455)">
+      <path d="M340 390 L250 330 L285 455 L250 575 L350 515Z" fill="#dc2626"/>
+      <path d="M330 385 Q620 315 900 390 Q965 410 985 455 Q965 500 900 520 Q620 590 330 520 Q285 455 330 385Z" fill="url(#rocketBody)" stroke="#64748b" stroke-width="5"/>
+      <path d="M835 372 Q955 405 985 455 Q955 505 835 538 Q885 455 835 372Z" fill="#ef4444"/>
+      <path d="M330 405 Q520 365 760 390 L760 430 Q520 405 330 445Z" fill="#38bdf8" opacity=".75"/>
+      <circle cx="690" cy="455" r="48" fill="#bae6fd" stroke="#475569" stroke-width="10"/>
+      <circle cx="675" cy="438" r="14" fill="#ffffff" opacity=".85"/>
+      <circle cx="520" cy="455" r="30" fill="#e0f2fe" stroke="#64748b" stroke-width="7"/>
+      <text x="390" y="505" font-size="34" font-weight="900" fill="#dc2626" letter-spacing="2">ROCKET</text>
+      <!-- steering wheel / handlebar -->
+      <path d="M735 385 L770 330" stroke="#334155" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="782" cy="318" r="34" fill="none" stroke="#334155" stroke-width="12"/>
+      <path d="M782 284 L782 352 M748 318 L816 318" stroke="#334155" stroke-width="8"/>
+    </g>
+
+    <!-- pelican wings holding chickens -->
+    <path d="M535 335 Q430 285 355 330 Q445 380 535 390Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="5"/>
+    <path d="M650 330 Q760 270 835 315 Q745 375 650 385Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="5"/>
+    <path d="M355 330 Q330 350 318 378 M835 315 Q858 338 862 368" stroke="#f97316" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+    <!-- two chickens -->
+    <g class="wiggle"><use href="#chicken" transform="translate(285 430) rotate(-8)"/></g>
+    <g class="wiggle2"><use href="#chicken" transform="translate(895 425) scale(-1 1) rotate(-6)"/></g>
+
+    <!-- pelican body sitting on rocket -->
+    <g>
+      <path class="scarf" d="M540 285 Q445 260 385 300 Q455 315 500 330 Q450 330 410 355 Q490 365 555 320Z" fill="#ef4444"/>
+      <ellipse cx="595" cy="355" rx="105" ry="88" fill="#ffffff" stroke="#94a3b8" stroke-width="5" transform="rotate(-12 595 355)"/>
+      <path d="M520 330 Q600 285 680 345 Q640 430 545 420 Q500 380 520 330Z" fill="#f1f5f9"/>
+      <!-- legs gripping rocket -->
+      <path d="M560 430 L535 485 M535 485 L505 500 M535 485 L565 505 M640 425 L675 475 M675 475 L645 495 M675 475 L708 490" stroke="#f97316" stroke-width="11" fill="none" stroke-linecap="round"/>
+      <!-- neck and head -->
+      <path d="M625 300 Q640 225 700 205 L735 250 Q690 285 675 335Z" fill="#ffffff" stroke="#94a3b8" stroke-width="5"/>
+      <circle cx="718" cy="218" r="58" fill="#ffffff" stroke="#94a3b8" stroke-width="5"/>
+      <path d="M675 178 Q705 130 750 165 Q720 150 700 180Z" fill="#e2e8f0"/>
+      <!-- long pelican beak with pouch -->
+      <path d="M760 205 L1015 245 L765 258 Q735 232 760 205Z" fill="#fb923c" stroke="#ea580c" stroke-width="4"/>
+      <path d="M765 252 L965 250 Q900 330 790 300 Q750 280 765 252Z" fill="#fdba74" stroke="#ea580c" stroke-width="4"/>
+      <path d="M1015 245 L985 262 L1000 232Z" fill="#dc2626"/>
+      <!-- goggles -->
+      <path d="M662 205 Q718 185 772 208" fill="none" stroke="#334155" stroke-width="13" stroke-linecap="round"/>
+      <circle cx="718" cy="214" r="30" fill="#bae6fd" fill-opacity=".72" stroke="#334155" stroke-width="9"/>
+      <circle cx="722" cy="218" r="7" fill="#111827"/>
+      <circle cx="725" cy="215" r="2.4" fill="#fff"/>
+      <circle cx="678" cy="252" r="13" fill="#fecdd3" opacity=".85"/>
+    </g>
+  </g>
+
+  <g font-family="inherit">
+    <rect x="330" y="712" width="540" height="54" rx="27" fill="#0f172a" opacity=".72"/>
+    <text x="600" y="748" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">左手一只鸡 · 右手一只鸡 · 冲上云霄</text>
+  </g>
+</svg>
+</div>
+<p>纯 SVG 手绘 · 火箭、飞机、鹈鹕和两只鸡都在这一页里</p>
+</body>
+</html>
